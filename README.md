@@ -31,7 +31,7 @@ AtmOS runs the air on your ship or station. Tag your blocks in their Custom Data
 
 AtmOS fills the programmable block's Custom Data with every setting at its default. Setup problems show up on the block's info panel, each with a code explained in the guide.
 
-`AtmOS.cs` is the packed build that fits under the game's 100,000-character limit. [`AtmOS_readable.cs`](AtmOS_readable.cs) is the same script with full names and comments, for reading or modifying. It's too long to paste into the game as is.
+`AtmOS.cs` is the packed build that fits under the game's 100,000-character limit. [`AtmOS_source.cs`](AtmOS_source.cs) is the same script with full names and comments, for reading or modifying. It's too long to paste into the game as is.
 
 ## Your first airlock
 
@@ -64,7 +64,7 @@ Open an issue here, or leave a comment on the Steam guide. Set `debug=true` unde
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+*License to be decided.*
 
 ---
 
