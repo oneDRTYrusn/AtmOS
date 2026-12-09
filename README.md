@@ -64,7 +64,7 @@ Open an issue here, or leave a comment on the Steam guide. Set `debug=true` unde
 
 ## License
 
-*License to be decided.*
+MIT. See [LICENSE](LICENSE).
 
 ---
 
