@@ -2,6 +2,8 @@
 
 Airlocks, oxygen, and breach sealing for Space Engineers. One programmable block, no mods required.
 
+**[Subscribe on the Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3839240337)**
+
 **[Read the full guide on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3839240337)**
 
 AtmOS runs the air on your ship or station. Tag your blocks in their Custom Data and it handles the rest. No timers, no groups, no event controllers wired into a rat's nest.
