@@ -2,7 +2,7 @@
 
 Airlocks, oxygen, and breach sealing for Space Engineers. One programmable block, no mods required.
 
-**[Subscribe on the Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3839240337)**
+**[Subscribe on the Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3853580199)**
 
 **[Read the full guide on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3839240337)**
 
